@@ -1,0 +1,748 @@
+{
+ "retrieved": "2026-12-06T15:04:28+00:00",
+ "daily": [
+  {
+   "date": "2026-09-16",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-16.json",
+   "as_of": "2026-09-16T08:01:38.000Z",
+   "methodology": "safety-score v9.49 | dews v6.22 | liquidity v6.4",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": 17,
+     "dewsBand": "WATCH",
+     "liquidityScore": 74
+    },
+    "stusds-sky": {
+     "safetyScore": 71,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 35
+    },
+    "scrvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 58
+    }
+   }
+  },
+  {
+   "date": "2026-09-20",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-20.json",
+   "as_of": "2026-09-20T08:00:26.000Z",
+   "methodology": "safety-score v9.5 | dews v6.22 | liquidity v6.5",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": 15,
+     "dewsBand": "CALM",
+     "liquidityScore": 68
+    },
+    "stusds-sky": {
+     "safetyScore": 71,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 36
+    },
+    "scrvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 61
+    }
+   }
+  },
+  {
+   "date": "2026-09-22",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-22.json",
+   "as_of": "2026-09-22T08:00:37.000Z",
+   "methodology": "safety-score v9.8 | dews v6.22 | liquidity v6.5",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 73,
+     "safetyGrade": "B",
+     "dewsScore": 13,
+     "dewsBand": "CALM",
+     "liquidityScore": 74
+    },
+    "stusds-sky": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 36
+    },
+    "scrvusd-curve": {
+     "safetyScore": 71,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 63
+    }
+   }
+  },
+  {
+   "date": "2026-09-25",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-25.json",
+   "as_of": "2026-09-25T08:00:55.000Z",
+   "methodology": "safety-score v9.92 | dews v6.27 | liquidity v6.8",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": 7,
+     "dewsBand": "CALM",
+     "liquidityScore": 74
+    },
+    "stusds-sky": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 36
+    },
+    "scrvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 60
+    }
+   }
+  },
+  {
+   "date": "2026-09-27",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-27.json",
+   "as_of": "2026-09-27T08:00:58.000Z",
+   "methodology": "safety-score v9.92 | dews v6.27 | liquidity v6.8",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 73,
+     "safetyGrade": "B",
+     "dewsScore": 9,
+     "dewsBand": "CALM",
+     "liquidityScore": 68
+    },
+    "stusds-sky": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 36
+    },
+    "scrvusd-curve": {
+     "safetyScore": 71,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 63
+    }
+   }
+  },
+  {
+   "date": "2026-09-30",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-09-30.json",
+   "as_of": "2026-09-30T08:00:17.000Z",
+   "methodology": "safety-score v9.94 | dews v6.30 | liquidity v6.92",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": 13,
+     "dewsBand": "CALM",
+     "liquidityScore": 74
+    },
+    "stusds-sky": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 36
+    },
+    "scrvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 69
+    }
+   }
+  },
+  {
+   "date": "2026-10-03",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-03.json",
+   "as_of": "2026-10-03T08:00:28.000Z",
+   "methodology": "safety-score v10.0 | dews v6.30 | liquidity v6.92",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 72,
+     "safetyGrade": "B",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 47
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 11,
+     "dewsBand": "CALM",
+     "liquidityScore": 74
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 66
+    }
+   }
+  },
+  {
+   "date": "2026-10-05",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-05.json",
+   "as_of": "2026-10-05T08:00:39.000Z",
+   "methodology": "safety-score v10.07 | dews v6.31 | liquidity v6.92",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 63,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 16,
+     "dewsBand": "WATCH",
+     "liquidityScore": 76
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 65
+    }
+   }
+  },
+  {
+   "date": "2026-10-07",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-07.json",
+   "as_of": "2026-10-07T08:00:59.000Z",
+   "methodology": "safety-score v10.09 | dews v6.32 | liquidity v6.92",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 63,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 45
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 18,
+     "dewsBand": "WATCH",
+     "liquidityScore": 75
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 67
+    }
+   }
+  },
+  {
+   "date": "2026-10-09",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-09.json",
+   "as_of": "2026-10-09T08:01:24.000Z",
+   "methodology": "safety-score v10.12 | dews v6.33 | liquidity v6.93",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 20,
+     "dewsBand": "WATCH",
+     "liquidityScore": 73
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 65
+    }
+   }
+  },
+  {
+   "date": "2026-10-10",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-10.json",
+   "as_of": "2026-10-10T08:01:30.000Z",
+   "methodology": "safety-score v10.14 | dews v6.33 | liquidity v6.93",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 17,
+     "dewsBand": "WATCH",
+     "liquidityScore": 72
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 66
+    }
+   }
+  },
+  {
+   "date": "2026-10-12",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-12.json",
+   "as_of": "2026-10-12T08:00:30.000Z",
+   "methodology": "safety-score v10.17 | dews v6.34 | liquidity v6.94",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 14,
+     "dewsBand": "CALM",
+     "liquidityScore": 73
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 67
+    }
+   }
+  },
+  {
+   "date": "2026-10-14",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-14.json",
+   "as_of": "2026-10-14T08:00:59.000Z",
+   "methodology": "safety-score v10.17 | dews v6.34 | liquidity v6.94",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 14,
+     "dewsBand": "CALM",
+     "liquidityScore": 72
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 67
+    }
+   }
+  },
+  {
+   "date": "2026-10-17",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-17.json",
+   "as_of": "2026-10-17T08:00:18.000Z",
+   "methodology": "safety-score v10.21 | dews v6.34 | liquidity v6.95",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 17,
+     "dewsBand": "WATCH",
+     "liquidityScore": 73
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 69
+    }
+   }
+  },
+  {
+   "date": "2026-10-19",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-19.json",
+   "as_of": "2026-10-19T08:00:26.000Z",
+   "methodology": "safety-score v10.22 | dews v6.34 | liquidity v6.95",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 62,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 13,
+     "dewsBand": "CALM",
+     "liquidityScore": 71
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 62
+    }
+   }
+  },
+  {
+   "date": "2026-10-22",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-22.json",
+   "as_of": "2026-10-22T08:00:50.000Z",
+   "methodology": "safety-score v10.27 | dews v6.37 | liquidity v6.97",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 63,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "crvusd-curve": {
+     "safetyScore": 44,
+     "safetyGrade": "D",
+     "dewsScore": 15,
+     "dewsBand": "CALM",
+     "liquidityScore": 74
+    },
+    "scrvusd-curve": {
+     "safetyScore": 42,
+     "safetyGrade": "D",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 67
+    }
+   }
+  },
+  {
+   "date": "2026-10-24",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-24.json",
+   "as_of": "2026-10-24T08:02:02.000Z",
+   "methodology": "safety-score v10.33 | dews v6.38 | liquidity v6.98",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 69,
+     "safetyGrade": "B-",
+     "dewsScore": 14,
+     "dewsBand": "CALM",
+     "liquidityScore": 72
+    },
+    "stusds-sky": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "scrvusd-curve": {
+     "safetyScore": 64,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 68
+    }
+   }
+  },
+  {
+   "date": "2026-10-27",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-27.json",
+   "as_of": "2026-10-27T08:01:00.000Z",
+   "methodology": "safety-score v10.34 | dews v6.38 | liquidity v6.98",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 69,
+     "safetyGrade": "B-",
+     "dewsScore": 20,
+     "dewsBand": "WATCH",
+     "liquidityScore": 74
+    },
+    "stusds-sky": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "scrvusd-curve": {
+     "safetyScore": 64,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 70
+    }
+   }
+  },
+  {
+   "date": "2026-10-28",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-28.json",
+   "as_of": "2026-10-28T08:00:53.000Z",
+   "methodology": "safety-score v10.36 | dews v6.38 | liquidity v6.98",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": 15,
+     "dewsBand": "CALM",
+     "liquidityScore": 71
+    },
+    "stusds-sky": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "scrvusd-curve": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 69
+    }
+   }
+  },
+  {
+   "date": "2026-10-30",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-10-30.json",
+   "as_of": "2026-10-30T08:00:54.000Z",
+   "methodology": "safety-score v10.37 | dews v6.38 | liquidity v6.98",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 70,
+     "safetyGrade": "B",
+     "dewsScore": 15,
+     "dewsBand": "CALM",
+     "liquidityScore": 77
+    },
+    "stusds-sky": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 49
+    },
+    "scrvusd-curve": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 72
+    }
+   }
+  },
+  {
+   "date": "2026-11-01",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-11-01.json",
+   "as_of": "2026-11-01T08:00:53.000Z",
+   "methodology": "safety-score v10.41 | dews v6.42 | liquidity v6.99",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 69,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 47
+    },
+    "crvusd-curve": {
+     "safetyScore": 64,
+     "safetyGrade": "C+",
+     "dewsScore": 15,
+     "dewsBand": "CALM",
+     "liquidityScore": 69
+    },
+    "scrvusd-curve": {
+     "safetyScore": 59,
+     "safetyGrade": "C",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 68
+    }
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-11-03.json",
+   "as_of": "2026-11-03T08:00:53.000Z",
+   "methodology": "safety-score v10.42 | dews v6.43 | liquidity v6.99",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 69,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 46
+    },
+    "crvusd-curve": {
+     "safetyScore": 64,
+     "safetyGrade": "C+",
+     "dewsScore": 18,
+     "dewsBand": "WATCH",
+     "liquidityScore": 69
+    },
+    "scrvusd-curve": {
+     "safetyScore": 59,
+     "safetyGrade": "C",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 66
+    }
+   }
+  },
+  {
+   "date": "2026-11-07",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-11-07.json",
+   "as_of": "2026-11-07T08:00:46.000Z",
+   "methodology": "safety-score v10.43 | dews v6.44 | liquidity v6.99",
+   "coins": {
+    "stusds-sky": {
+     "safetyScore": 69,
+     "safetyGrade": "B-",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 47
+    },
+    "crvusd-curve": {
+     "safetyScore": 64,
+     "safetyGrade": "C+",
+     "dewsScore": 17,
+     "dewsBand": "WATCH",
+     "liquidityScore": 67
+    },
+    "scrvusd-curve": {
+     "safetyScore": 59,
+     "safetyGrade": "C",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 68
+    }
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "url": "https://pharos.watch/datasets/scores-latest/2026-12-05.json",
+   "as_of": "2026-12-05T08:00:53.000Z",
+   "methodology": "safety-score v10.60 | dews v6.60 | liquidity v7.59",
+   "coins": {
+    "crvusd-curve": {
+     "safetyScore": 65,
+     "safetyGrade": "B-",
+     "dewsScore": 19,
+     "dewsBand": "WATCH",
+     "liquidityScore": 79
+    },
+    "stusds-sky": {
+     "safetyScore": 63,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 71
+    },
+    "scrvusd-curve": {
+     "safetyScore": 60,
+     "safetyGrade": "C+",
+     "dewsScore": null,
+     "dewsBand": null,
+     "liquidityScore": 92
+    }
+   }
+  }
+ ],
+ "depeg_export": {
+  "url": "https://pharos.watch/datasets/depeg-history/latest.csv",
+  "header": "# Pharos pharos.watch | Endpoint: depeg-history | As of: 2026-12-06T12:44:15.194Z | URL: https://pharos.watch/datasets/depeg-history/latest.csv | Methodology: depeg-dews v6.60 | Freshness: retrospective windowed event history; incomplete coverage (source watermark and common ledger generation unavailable); source generation identifies the local capture | Source generation: sha256:6cc71f82384dd98d4140853a26749762a53448f7438844c8975151a8d8618e12 | Source observation started: 2026-12-06T12:44:05.282Z | Window snapshot as of: 2026-12-05T08:00:53.000Z",
+  "events": 43,
+  "first": "2026-09-07T05:16:19.000Z",
+  "last": "2026-12-05T10:46:37.000Z",
+  "coins": {
+   "stusds-sky": [],
+   "crvusd-curve": [],
+   "scrvusd-curve": []
+  }
+ },
+ "pages": {
+  "stusds": {
+   "url": "https://pharos.watch/stablecoin/stusds-sky/",
+   "status": 200,
+   "excerpts": [
+    "Loan repayment restores some stUSDS withdrawal capacity",
+    "On November 30, Rune Christensen reported repaying 69 million USDS through a Galaxy-led SKY sale, with 5.55 million USDS still owed. Sky\u2019s dashboard showed 83.77% utilization and $17.4 million available for withdrawals that day. Holders can redeem only while the pool has unused USDS.",
+    "stUSDS depositors supply USDS to borrowers who pledge SKY, the protocol\u2019s own governance token. In return, depositors earn the stUSDS Rate and take the first loss if the collateral falls short. The value of that collateral can fall just when the protocol is under stress. Withdrawals draw on the pool\u2019s unused USDS. A borrower repayment can free funds immediately, as holders saw on November 30, but other holders can draw down that liquidity before a withdrawal clears. Pharos measures this limit from the contract. The C+ overall grade reflects the additional risk holders take relative to senior sUSDS. Sky governance controls whether liquidation auctions can run. Auctions were disabled during the November liquidity squeeze. If an auction raises too little to cover the debt, the shortfall reduces the USDS each stUSDS share can redeem.",
+    "Auction shortfall is socialized directly to stUSDS holders through cut(), which lowers chi and therefore redeemable USDS per share. Governance can zero the branch line to halt new Lockstake borrowing and can stop the Clipper; the reviewed implementation assumes Maker emergency shutdown cannot be triggered and requires any system shutdown to be orchestrated by governance. At the reviewed block the Clipper was fully stopped, branch debt remained positive, and no auction debt was active."
+   ],
+   "missing": []
+  },
+  "crvusd": {
+   "url": "https://pharos.watch/stablecoin/crvusd-curve/",
+   "status": 200,
+   "excerpts": [
+    "At block 26,521,651 the five PegKeeper pairs held 1.19M USDC, 1.59M USDT, 4.88M PYUSD, 1.23M frxUSD and 0.175M GHO, reported separately rather than summed as dollars. Independent get_dy quotes against each pool's unchanged state totalled 11.36M crvUSD of input to receive 99% of each pair's counter-asset reserve. This sums crvUSD inputs only, not a simulated sale or the resulting peg.",
+    "Only PegKeeper contracts redeem; holders exit through markets.",
+    "Peg Stability Reserve (PegKeeper) contracts deposit or withdraw pre-minted crvUSD into Curve pools paired with USDC, USDT, PYUSD, frxUSD, and GHO to restore the peg; borrow rate adjusts dynamically, rising when crvUSD trades below $1 to incentivize repayments"
+   ],
+   "missing": []
+  },
+  "crvusd_case_study": {
+   "url": "https://pharos.watch/learn/case-studies/crvusd-exploit-trilogy/",
+   "status": 200,
+   "excerpts": [
+    "Three exploit-driven stress events across two years each pushed crvUSD off peg by single-digit percentages, and each time it recovered within hours.",
+    "A freshly deployed Resupply market using a crvUSD-denominated CurveLend vault share (cvcrvUSD) as collateral was hit by an ERC-4626 empty-vault donation attack roughly 90 minutes after launch. A rounding-to-zero bug in the exchange-rate calculation bypassed the solvency check, letting the attacker borrow the market's full ~$10M reUSD limit against 1 wei of collateral for about $9.5M net. The downstream sell pressure pushed crvUSD to roughly $0.968, a ~3.2% deviation, before recovery; Resupply paused the market within about an hour.",
+    "PegKeeper inventory and reach: a sharp one-sided dislocation can temporarily exhaust the reserves' ability to act, as in the 2024 upward depeg.",
+    "Founder and whale loan concentration: outsized CRV-backed positions on LlamaLend and external lenders remain the most likely re-trigger for crvUSD stress.",
+    "Downstream dependencies: protocols that borrow crvUSD or use its spot price as an oracle (UwU Lend, Resupply) extend the risk surface beyond Curve's own contracts."
+   ],
+   "missing": []
+  }
+ }
+}
